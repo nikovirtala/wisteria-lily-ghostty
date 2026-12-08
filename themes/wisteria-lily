@@ -1,0 +1,27 @@
+# Wisteria Lily for Ghostty
+# A warm light theme with wisteria purple accents.
+# Based on https://github.com/nikovirtala/wisteria-lily
+
+background = #f6edda
+foreground = #005661
+cursor-color = #a66bff
+cursor-text = #fef8ec
+selection-background = #dbc4ff
+selection-foreground = #005661
+
+palette = 0=#003b42
+palette = 1=#ff7a5f
+palette = 2=#00bb44
+palette = 3=#da9300
+palette = 4=#39a7ff
+palette = 5=#a66bff
+palette = 6=#00b5ab
+palette = 7=#8ca6a6
+palette = 8=#004d57
+palette = 9=#ff9786
+palette = 10=#00ce4c
+palette = 11=#c2b600
+palette = 12=#6ab9ff
+palette = 13=#ff88ed
+palette = 14=#00c8be
+palette = 15=#bbc3c4
